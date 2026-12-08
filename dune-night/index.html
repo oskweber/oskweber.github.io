@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dune Movie Night</title>
+<meta name="claude:search" content="A personal invitation page for a Dune: Part Two movie night at home. It shows a desert dusk scene with layered dunes and two moons, the date, time and plan for the evening, and RSVP buttons. It looks like an illustrated film-night poster in warm spice and night tones.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* VOICE: warm, a little cinematic, a little cheeky — a love note dressed as a film poster.
+   IDEA: a ticket to a private screening on a desert planet.
+   PICTURE: layered dunes at dusk under two moons, drifting sand, a tiny tent glowing far off.
+   COLOUR and TYPE: spice orange, deep dusk violet, pale moon gold; Marcellus titles + Inter.
+   LAYOUT: one screen: scene on top, ticket card overlapping its foot, RSVP inside the ticket. */
+:root{color-scheme:light dark;--bg:light-dark(#f6e6cf,#170f1c);--ink:light-dark(#2a1610,#f7e9d6);--soft:light-dark(#6b4632,#c9b2a0);--spice:#e2772f;--card:light-dark(#fff8ee,#24182b);--line:light-dark(#e6cfb1,#3d2a44)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Marcellus,Georgia,serif;font-weight:400;margin:0;text-wrap:balance;line-height:1.05}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.scene{position:relative;height:min(62vh,560px);min-height:340px;overflow:hidden;background:linear-gradient(#1b1030 0%,#4a1f3f 38%,#b44a2c 72%,#f0a14a 100%)}
+.scene svg{position:absolute;inset:0;width:100%;height:100%}
+.hello{position:absolute;inset:clamp(20px,5vw,56px) max(5vw,16px) auto;color:#fbeedd;text-align:center;z-index:2}
+.hello p{margin:0 0 10px;font-size:15px;letter-spacing:.02em;opacity:.85}
+.hello h1{font-size:clamp(38px,7vw,64px);text-shadow:0 2px 24px rgba(0,0,0,.35)}
+.hello .sub{margin-top:12px;font-size:17px;opacity:.9}
+.grain{animation:drift 14s linear infinite}
+@keyframes drift{from{transform:translateX(0)}to{transform:translateX(-200px)}}
+.glow{animation:flick 3s ease-in-out infinite}
+@keyframes flick{50%{opacity:.6}}
+</style>
+<header class="scene" aria-label="A desert at dusk under two moons">
+  <svg viewBox="0 0 1200 560" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <radialGradient id="m1" cx="40%" cy="40%"><stop offset="0" stop-color="#fff7e2"/><stop offset="1" stop-color="#f1d6a6"/></radialGradient>
+      <radialGradient id="m2" cx="40%" cy="40%"><stop offset="0" stop-color="#f6e2c6"/><stop offset="1" stop-color="#c99f7a"/></radialGradient>
+      <linearGradient id="d1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a3a2e"/><stop offset="1" stop-color="#5a2230"/></linearGradient>
+      <linearGradient id="d2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c35a2c"/><stop offset="1" stop-color="#8a3a2a"/></linearGradient>
+      <linearGradient id="d3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e88a3c"/><stop offset="1" stop-color="#b45a2a"/></linearGradient>
+      <radialGradient id="tg"><stop offset="0" stop-color="#ffd38a" stop-opacity=".9"/><stop offset="1" stop-color="#ffd38a" stop-opacity="0"/></radialGradient>
+    </defs>
+    <g fill="#fff4dc" opacity=".7" id="stars"></g>
+    <circle cx="930" cy="120" r="54" fill="url(#m1)"/>
+    <circle cx="912" cy="108" r="9" fill="#e6c99a" opacity=".5"/>
+    <circle cx="1030" cy="190" r="22" fill="url(#m2)"/>
+    <path d="M0 380 C180 330 300 350 460 372 S760 330 900 350 S1100 380 1200 360 V560 H0Z" fill="url(#d1)"/>
+    <circle cx="742" cy="352" r="40" fill="url(#tg)" class="glow"/>
+    <path d="M728 360 L742 340 L756 360Z" fill="#ffcf85"/>
+    <path d="M0 430 C140 390 320 400 480 430 S820 470 1000 420 S1150 410 1200 420 V560 H0Z" fill="url(#d2)"/>
+    <path d="M0 430 C140 390 320 400 480 430" fill="none" stroke="#f0a060" stroke-width="2" opacity=".5"/>
+    <path d="M0 500 C200 460 380 470 560 500 S900 520 1200 480 V560 H0Z" fill="url(#d3)"/>
+    <path d="M560 500 C700 520 900 520 1200 480" fill="none" stroke="#ffc07a" stroke-width="2" opacity=".6"/>
+    <g class="grain" fill="#ffe0b0" opacity=".35" id="sand"></g>
+  </svg>
+  <div class="hello">
+    <p>A private screening for one very important guest</p>
+    <h1>Dune: Part Two<br>movie night</h1>
+    <div class="sub">at my place · you, me, and a desert planet</div>
+  </div>
+</header>
+
+<style>
+.wrap{max-width:620px;margin:-56px auto 0;padding:0 16px 48px;position:relative;z-index:3}
+.ticket{background:var(--card);border-radius:18px;box-shadow:0 18px 50px rgba(40,10,20,.25);overflow:hidden}
+.top{padding:28px clamp(20px,5vw,36px) 22px}
+.top h2{font-size:32px;margin-bottom:6px}
+.top .lead{color:var(--soft);margin:0 0 22px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.facts div{border-left:2px solid var(--spice);padding-left:12px}
+.facts b{display:block;font-size:13px;color:var(--soft);font-weight:500}
+.facts span{font-size:17px;font-weight:600;white-space:nowrap}
+.tear{height:0;border-top:2px dashed var(--line);margin:0 18px;position:relative}
+.tear::before,.tear::after{content:"";position:absolute;top:-13px;width:24px;height:24px;border-radius:50%;background:var(--bg)}
+.tear::before{left:-30px}.tear::after{right:-30px}
+.plan{padding:22px clamp(20px,5vw,36px) 8px}
+.plan h3{font:600 13px Inter,sans-serif;color:var(--soft);margin:0 0 10px}
+.plan ul{list-style:none;padding:0;margin:0}
+.plan li{display:grid;grid-template-columns:4.2em 1fr;gap:12px;padding:9px 0;border-bottom:1px solid var(--line)}
+.plan li:last-child{border:0}
+.plan time{font-family:Marcellus,serif;font-size:18px;color:var(--spice);white-space:nowrap}
+@media(max-width:520px){.facts{grid-template-columns:1fr}.top h2{font-size:28px}}
+</style>
+<main class="wrap">
+  <article class="ticket">
+    <section class="top">
+      <h2>You're invited</h2>
+      <p class="lead">Two hours and forty-six minutes of sand, sandworms and very dramatic music — and I saved you the best spot on the couch.</p>
+      <div class="facts">
+        <div><b>When</b><span>Tue, 15 Dec</span></div>
+        <div><b>Doors open</b><span>7:00 pm</span></div>
+        <div><b>Where</b><span>My place</span></div>
+      </div>
+    </section>
+    <div class="tear" aria-hidden="true"></div>
+    <section class="plan">
+      <h3>The plan for the evening</h3>
+      <ul>
+        <li><time>7:00</time><span>You arrive. Blankets, cushions and a fully stocked snack table await.</span></li>
+        <li><time>7:15</time><span>Spice-level popcorn (sweet, salty, or both — no judgement).</span></li>
+        <li><time>7:30</time><span>Lights down, phones away, sound up.</span></li>
+        <li><time>10:16</time><span>Credits roll. Debrief, hot chocolate, and arguing about who'd survive on Arrakis.</span></li>
+      </ul>
+    </section>
+
+<style>
+.rsvp{padding:20px clamp(20px,5vw,36px) 30px;text-align:center}
+.rsvp p{margin:0 0 14px;font-weight:500}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;position:relative;min-height:56px}
+button{font:600 16px Inter,sans-serif;min-height:48px;padding:0 26px;border-radius:999px;cursor:pointer;border:2px solid var(--spice);transition:transform .25s ease}
+button:focus-visible{outline:3px solid #f0a14a;outline-offset:3px}
+.yes{background:var(--spice);color:#fff}
+.yes:hover{transform:scale(1.05)}
+.no{background:transparent;color:var(--ink)}
+.done{display:none;padding:6px 0}
+.done h2{font-size:30px;margin-bottom:8px;color:var(--spice)}
+.done p{color:var(--soft);font-weight:400}
+.ticket.ok .ask{display:none}.ticket.ok .done{display:block}
+.note{font-size:13px;color:var(--soft);text-align:center;margin-top:18px}
+</style>
+    <section class="rsvp" aria-live="polite">
+      <div class="ask">
+        <p>So… are you coming?</p>
+        <div class="btns">
+          <button class="yes" id="yes">Yes, obviously</button>
+          <button class="no" id="no">No</button>
+        </div>
+      </div>
+      <div class="done">
+        <h2>It's a date.</h2>
+        <p>Seat reserved, popcorn queued. Bring cozy socks — the desert gets cold at night.</p>
+      </div>
+    </section>
+  </article>
+  <p class="note">Dress code: comfy. Stillsuits optional.</p>
+</main>
+
+<script>
+{
+  const NS='http://www.w3.org/2000/svg';
+  const stars=document.getElementById('stars');
+  for(let i=0;i<70;i++){const c=document.createElementNS(NS,'circle');c.setAttribute('cx',(i*173)%1200);c.setAttribute('cy',(i*97)%300);c.setAttribute('r',i%7?0.9:1.6);stars.appendChild(c)}
+  const sand=document.getElementById('sand');
+  for(let i=0;i<120;i++){const c=document.createElementNS(NS,'circle');c.setAttribute('cx',(i*61)%1400);c.setAttribute('cy',400+(i*37)%150);c.setAttribute('r',1+(i%3)*0.6);sand.appendChild(c)}
+
+  const ticket=document.querySelector('.ticket');
+  const no=document.getElementById('no');
+  const lines=['Are you sure?','Think of the popcorn','There will be snacks','Wrong button','Try the other one'];
+  let n=0;
+  const dodge=()=>{
+    const wrap=no.parentElement.getBoundingClientRect();
+    const x=(Math.random()-.5)*Math.min(240,wrap.width-120);
+    const y=(Math.random()-.5)*40;
+    no.style.transform=`translate(${x}px,${y}px)`;
+    no.textContent=lines[n++%lines.length];
+  };
+  no.addEventListener('mouseenter',dodge);
+  no.addEventListener('click',e=>{e.preventDefault();dodge()});
+  document.getElementById('yes').addEventListener('click',()=>{
+    ticket.classList.add('ok');
+    try{localStorage.setItem('dune-rsvp','yes')}catch(e){}
+  });
+  try{if(localStorage.getItem('dune-rsvp')==='yes')ticket.classList.add('ok')}catch(e){}
+}
+</script>
+</body>
+</html>
