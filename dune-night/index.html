@@ -163,9 +163,8 @@ button:focus-visible{outline:3px solid #f0a14a;outline-offset:3px}
   no.addEventListener('click',e=>{e.preventDefault();dodge()});
   document.getElementById('yes').addEventListener('click',()=>{
     ticket.classList.add('ok');
-    try{localStorage.setItem('dune-rsvp','yes')}catch(e){}
   });
-  try{if(localStorage.getItem('dune-rsvp')==='yes')ticket.classList.add('ok')}catch(e){}
+  try{localStorage.removeItem('dune-rsvp')}catch(e){}
 }
 </script>
 </body>
